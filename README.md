@@ -122,7 +122,6 @@ The computer picks a random value between 1–3 each round. The game compares ch
 
 ## 👤 Author
 
-**Your Name**
 - GitHub: [@mohamedfadilitech](https://github.com/mohamedfadilitech)
 
 ---
